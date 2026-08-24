@@ -7,7 +7,6 @@ import BpkText from '@skyscanner/backpack-web/bpk-component-text';
 import format from 'date-fns/format';
 import './App.scss';
 
-// Configuration arrays and formatting functions required by BpkCalendar
 const formatDateFull = (date) => format(date, 'EEEE, do MMMM yyyy');
 const formatMonth = (date) => format(date, 'MMMM yyyy');
 
